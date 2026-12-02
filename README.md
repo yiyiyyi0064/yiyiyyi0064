@@ -2,8 +2,6 @@
 
 ### Patience! The windmill never strays in search of the wind.
 
-- 🌱 I'm currently learning **LLMSys**
-
 - 📫 How to reach me **yiyiyyi333@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
